@@ -21,19 +21,29 @@ AI-assisted workflows to create meaningful digital experiences.
 
 ## Tools & Technologies
 
-**Design**
+**UI/UX & Visual Design**  
 Figma · Adobe Illustrator · Adobe Photoshop
 
-**Development**
-Astro · Framer · WordPress · HTML · CSS · GitHub · Cloudflare
+**Motion & Interaction Design**  
+Lottie
 
-**Analytics & Optimization**
-Google Analytics 4 · Google Tag Manager · Amplitude
-· Google Search Console
+**Web Design & Development**  
+Astro · Framer · WordPress · HTML · CSS
 
-**AI Tools**
-ChatGPT · Claude
+**Version Control & Deployment**  
+GitHub · Cloudflare
 
+**Product & Web Analytics**  
+Google Analytics 4 · Amplitude
+
+**Tracking & SEO**  
+Google Tag Manager · Google Search Console
+
+**AI-Assisted Design & Development**  
+Claude · ChatGPT
+
+**Project Management & Collaboration**  
+ClickUp · Notion
 ## Featured Projects
 
 ### SELECTED Creative
