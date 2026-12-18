@@ -1,16 +1,68 @@
-## Hi there 👋
+# Hi, I'm Stevanie Yuliana.
 
-<!--
-**stevanieyulianaa/stevanieyulianaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Product Designer | Web Designer | AI-Assisted Design
 
-Here are some ideas to get you started:
+Thoughtful decisions. Meaningful experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a multidisciplinary designer with 7+ years of experience
+in visual and product design, including 5+ years in UI/UX.
+
+I bring together design, technology, systems thinking, and
+AI-assisted workflows to create meaningful digital experiences.
+
+## Areas of Expertise
+
+- UI/UX & Digital Product Design
+- Website Design & Development
+- Design Systems & Scalable Components
+- Branding & Visual Communication
+- Product Analytics & Data-Informed Design
+- AI-Assisted Design & Development
+
+## Tools & Technologies
+
+**Design**
+Figma · Adobe Illustrator · Adobe Photoshop
+
+**Development**
+Astro · Framer · WordPress · HTML · CSS · GitHub · Cloudflare
+
+**Analytics & Optimization**
+Google Analytics 4 · Google Tag Manager · Amplitude
+· Google Search Console
+
+**AI Tools**
+ChatGPT · Claude
+
+## Featured Projects
+
+### SELECTED Creative
+End-to-end creative agency website design, development,
+deployment, and technical SEO.
+
+[Explore Website](https://selectedcreative.com)
+
+### Personal Portfolio
+A showcase of my product design, visual design,
+and design-to-development experience.
+
+[Explore Portfolio](https://stevanieyuliana-portfolio.pages.dev)
+
+## Currently Exploring
+
+- AI Agents & Conversational UX
+- AI-Assisted Frontend Development
+- Design-to-Code Workflows
+- Scalable Design Systems
+
+## Let's Connect
+
+Open to freelance projects, remote opportunities,
+and international creative collaborations.
+
+[Personal Website](https://stevanieyuliana-portfolio.pages.dev)
+· [Behance](https://www.behance.net/stevanieyulianaa)
+
+---
+
+Design with purpose. Build with curiosity.
